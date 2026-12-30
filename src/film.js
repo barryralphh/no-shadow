@@ -108,7 +108,7 @@ steal(t,u,n){mood('dark');const c=at(noon,-.5,0,-6,0);c.armR.rotation.x=-1.6*seg
  const g=guard(0,lerp(2.4,.4,pull),lerp(6,-4.5,pull),lerp(1.4,.8,pull),1,Math.PI*(1-pull));g.g.position.y=Math.sin(pull*Math.PI)*2.5;g.armL.rotation.x=g.armR.rotation.x=-2.6*Math.sin(pull*Math.PI);g.g.rotation.z=Math.sin(t*14)*.2*Math.sin(pull*Math.PI);
  stream(t,[2,3,3],[-1,5,-5],pull>0&&pull<1?1:0,2);lie(m,fall);m.face({eyes:fall>.3?'closed':'wide',mouth:'o',brow:'worried'});
  if(fall>0){r.g.rotation.y=1.5;r.g.position.x=-1.4;r.armR.rotation.x=-1.4;r.face({eyes:'wide',mouth:'o',brow:'worried'});}glowLight.intensity=60;glowLight.position.set(0,6,-2);
- if(t<n[1]-.2)look([6,11,19],[5,10,16],[0,3,-1],[0,3,-2],seg(t,n[0],n[1]));else look([5.5,15,13],[4.5,14,11],[0,1.5,2],[.5,1,2.5],seg(t,n[1],n[1]+3));},
+ if(t<n[1]-.2)look([5.5,17,15],[5,16,12],[0,2,0],[0,2,-1],seg(t,n[0],n[1]));else look([5.5,15,13],[4.5,14,11],[0,1.5,2],[.5,1,2.5],seg(t,n[1],n[1]+3));},
 beg(t,u,n){mood('dark');const m=at(mum,2,0,5,Math.PI);lie(m,1);m.face({eyes:'closed',mouth:'flat'});const r=at(rex,0,0,3,Math.PI);kneelRex(r,1);r.armL.rotation.x=r.armR.rotation.x=-1.3;r.face({eyes:'wide',mouth:'open',open:.3+.7*Math.abs(Math.sin(t*9)),brow:'worried'});
  const c=at(noon,0,0,-3,0);c.face({eyes:'half',mouth:t>n[2]?'open':'grin',open:.3+.3*Math.abs(Math.sin(t*8)),brow:'smug'});c.head.rotation.x=.3;guard(1,3.6,-5,1.3,1);glowLight.intensity=50;glowLight.position.set(0,7,1);
  if(t<n[1]-.2){r.g.rotation.y=Math.PI;look([-4.5,11,-10],[-4,10,-8],[0,2,3],[0,2,3],seg(t,n[0]-.3,n[1]));}else look([-6,3,12],[-5,2.6,9],[0,4.5,-2],[0,5.2,-2],seg(t,n[1],n[2]+3));},
@@ -120,7 +120,7 @@ stand(t,u,n){mood('dark');const up=ease(seg(t,n[0],n[0]+1.2));const r=at(rex,0,0
 kneel(t,u,n){mood('dark');const r=at(rex,0,0,8,Math.PI);idle(r,t);const c=at(noon,0,0,-1,Math.sin(t*2.2)*1.4);c.face({eyes:'wide',mouth:'o',brow:'worried'});
  const turn=seg(t,n[0],n[0]+3),k=seg(t,n[1]+.6,n[1]+2.2);troop(t,99,0,-8,k,1,(1-ease(turn))*2.4);[[-5,1],[5,1],[-7,6],[7,6]].forEach(([x,z],i)=>{const g=guard(i,x,z,1.3,1,Math.atan2(-x,8-z)*ease(turn));kneelRex(g,ease(k));g.head.rotation.x=.5*k;});
  glowLight.intensity=90;glowLight.position.set(0,6,9);
- if(t<n[1]-.2)look([9,7,16],[5,8,19],[0,4,-8],[0,4,-8],seg(t,n[0],n[1]));else look([5,6,18],[3.5,8,19],[0,2.5,4],[0,1.5,-2],seg(t,n[1],n[1]+3.5));},
+ if(t<n[1]-.2)look([9,7,16],[5,8,19],[0,4,-8],[0,4,-8],seg(t,n[0],n[1]));else look([5.5,9,21],[5,12,24],[-.5,2,3],[-.5,1,-1],seg(t,n[1],n[1]+3.5));},
 crawl(t,u,n){mood('dark');const c=at(noon,0,0,0,0);c.face({eyes:t>n[2]?'wide':'open',mouth:t>n[1]?'open':'flat',open:.5+.5*Math.abs(Math.sin(t*11)),brow:t>n[2]?'worried':'angry'});c.armR.rotation.x=-2*seg(t,n[1],n[1]+.4)*(1-seg(t,n[2],n[2]+1));
  troop(t,99,0,-9,1);const p=seg(t,n[2],n[2]+4);const g=guard(0,lerp(1.8,5,p),lerp(-3.8,7,p),1.4,1,.5);const down=ease(seg(p,0,.25));g.g.rotation.x=1.45*down;g.g.position.y=.7*down;g.armL.rotation.x=-2.6+Math.sin(t*6)*.7*down;g.armR.rotation.x=-2.6-Math.sin(t*6)*.7*down;
  if(p>0)c.head.rotation.y=.5*p;glowLight.intensity=50;glowLight.position.set(2,5,5);
