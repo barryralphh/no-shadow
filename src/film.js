@@ -95,7 +95,7 @@ fight(t,u,n){mood('dark');const c=at(noon,0,0,-7,0);c.face({eyes:'half',mouth:'g
  war.forEach((w,i)=>{const x=(i-1.5)*3.1,run=seg(t,n[0],n[0]+2.8),turn=seg(t,n[0]+3,n[0]+4),fall=seg(t,n[1]+i*.5,n[1]+i*.5+.7);const z=lerp(12,2+(i%2)*1.5,run);
   const m=at(w,x,0,z,turn>.5&&fall===0?0:Math.PI);if(run<1){walk(m,t*11+i,.9);flex(m);}m.armR.rotation.x=-2.3+Math.sin(t*6+i)*.4*(1-turn);m.face({eyes:turn>.5?'wide':'open',mouth:turn>.5?'o':'grin',brow:'angry'});lie(m,fall);
   const g=guard(i,x,z+(run<1||turn===0?2.6:2.6),1.35,seg(t,n[0]+2.5,n[0]+3.4),Math.PI);g.armL.rotation.x=g.armR.rotation.x=-1.2-turn*.5-Math.sin(t*9+i)*.5*turn;});
- if(t<n[0]+2.9)look([8,5,26],[10,4,20],[0,3,6],[0,3,3],seg(t,n[0],n[0]+2.9));else look([-4,24,16],[-3,23,15],[0,1,3],[0,1,2],seg(t,n[0]+2.9,n[1]+3));},
+ if(t<n[0]+2.9)look([11,8,34],[13,7,29],[0,3,6],[0,3,3],seg(t,n[0],n[0]+2.9));else look([-4,24,16],[-3,23,15],[0,1,3],[0,1,2],seg(t,n[0]+2.9,n[1]+3));},
 escape(t,u,n){mood('dark');const l=n[1];if(t<l-.2){const c=at(noon,0,0,lerp(-30,-16,seg(t,n[0]-.3,l)),0);walk(c,t*4,.35);flex(c);troop(t,66,0,c.g.position.z-6);glowLight.intensity=60;glowLight.position.set(0,8,c.g.position.z+4);look([2,2,2],[3,3,4],[0,6,-22],[0,6,-20],seg(t,n[0],l));}
  else{const z=lerp(-4,14,seg(t,l,n[1]+5));const r=at(rex,-1.4,0,z+1.4,0),m=at(mum,1.6,0,z,0);[r,m].forEach((c,i)=>{walk(c,t*11+i*2,.95);flex(c);c.face({eyes:'wide',mouth:'open',open:.4,brow:'worried'});});r.armR.rotation.z=-.7;m.armL.rotation.z=.7;
   guard(0,3.2,z-2.6,1.4,1).hips.position.y=2+Math.abs(Math.sin(t*11))*.2;walk(sh[0],t*11,.9);flex(sh[0]);const c=at(noon,0,0,-20,0);troop(t,44,0,-27);
