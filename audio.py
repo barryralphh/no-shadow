@@ -1,7 +1,7 @@
 import json,re,sys,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 k=Kokoro(sys.argv[1],sys.argv[2]);SR=24000;rng=np.random.RandomState(7)
-V={'nar':('am_fenrir',.94,1.0,'en-us'),'mum':('af_heart',.9,1.0,'en-us'),'noon':('bm_george',.9,.86,'en-gb'),'rex':('am_puck',1.0,1.12,'en-us')}
+V={'nar':('am_michael',.94,1.0,'en-us'),'mum':('af_heart',.9,1.0,'en-us'),'noon':('bm_george',.9,.86,'en-gb'),'rex':('am_puck',1.0,1.12,'en-us')}
 clips=[];words=[];scenes=[];t=0.4
 for sc,who,text,gap in json.load(open('lines.json')):
     name,speed,pitch,lang=V[who]
