@@ -1,0 +1,218 @@
+[
+[
+"world",
+"nar",
+"Everyone in this world is born with a shadow.",
+0.5
+],
+[
+"world",
+"nar",
+"And your shadow protects you from danger.",
+1.0
+],
+[
+"world",
+"nar",
+"The stronger you are, the stronger your shadow becomes.",
+0.9
+],
+[
+"birth",
+"nar",
+"But when Rex was born, there was something terribly wrong.",
+0.6
+],
+[
+"birth",
+"nar",
+"He had no shadow.",
+1.4
+],
+[
+"laugh",
+"nar",
+"Other children laughed at him, and even the strongest warriors believed he would never survive outside the village.",
+0.8
+],
+[
+"bed",
+"nar",
+"But his mother never treated him differently.",
+0.4
+],
+[
+"bed",
+"nar",
+"Every night, she would sit beside his bed and tell him the same thing.",
+0.5
+],
+[
+"bed",
+"mum",
+"One day, you'll understand why you're different.",
+1.2
+],
+[
+"years",
+"nar",
+"Years passed, and Rex still had no shadow.",
+1.0
+],
+[
+"dark",
+"nar",
+"Then, one evening, the entire kingdom went dark.",
+1.3
+],
+[
+"noon",
+"nar",
+"A mysterious man named Noon had arrived.",
+0.6
+],
+[
+"noon",
+"nar",
+"He possessed the ability to steal people's shadows, and turn them into his own army.",
+0.8
+],
+[
+"fight",
+"nar",
+"The kingdom's strongest warriors attacked him, but their shadows suddenly turned against them.",
+0.7
+],
+[
+"fight",
+"nar",
+"One by one, the warriors fell.",
+1.1
+],
+[
+"escape",
+"nar",
+"And soon, Noon reached Rex's village.",
+0.7
+],
+[
+"escape",
+"nar",
+"Rex tried to escape with his mother, but Noon noticed something strange.",
+0.8
+],
+[
+"mock",
+"nar",
+"There was no shadow following Rex.",
+0.9
+],
+[
+"mock",
+"noon",
+"Ha ha ha. Worthless.",
+0.9
+],
+[
+"steal",
+"nar",
+"Then he reached out, and stole Rex's mother's shadow.",
+1.2
+],
+[
+"steal",
+"nar",
+"For the first time in his life, Rex saw his mother collapse.",
+1.0
+],
+[
+"beg",
+"rex",
+"Give it back. Please!",
+0.6
+],
+[
+"beg",
+"nar",
+"But Noon simply smiled.",
+0.5
+],
+[
+"beg",
+"noon",
+"Without her shadow, she'll never protect you again.",
+1.3
+],
+[
+"stand",
+"nar",
+"Rex stood up.",
+1.2
+],
+[
+"stand",
+"nar",
+"And suddenly, every stolen shadow in the kingdom stopped moving.",
+1.0
+],
+[
+"kneel",
+"nar",
+"Noon looked around, as thousands of shadows began turning towards Rex.",
+0.8
+],
+[
+"kneel",
+"nar",
+"Then they all dropped to their knees.",
+1.6
+],
+[
+"crawl",
+"nar",
+"Noon tried to command them, but they wouldn't listen.",
+0.5
+],
+[
+"crawl",
+"noon",
+"Get up! I command you!",
+0.6
+],
+[
+"crawl",
+"nar",
+"His own shadow began crawling away from him.",
+1.2
+],
+[
+"truth",
+"nar",
+"Rex finally understood what his mother had been trying to tell him.",
+0.8
+],
+[
+"truth",
+"nar",
+"He wasn't born without a shadow.",
+0.9
+],
+[
+"truth",
+"nar",
+"He was born without needing one.",
+1.4
+],
+[
+"home",
+"nar",
+"Because every shadow in the kingdom belonged to him.",
+0.9
+],
+[
+"home",
+"nar",
+"And now, they had come home.",
+4.0
+]
+]
